@@ -16,20 +16,20 @@
        
 🔽 Min Heap vs 🔼 Max Heap
 
-🔽 Min Heap
-    Parent is smaller than children
-    parent ≤ left child
-    parent ≤ right child
-
-  👉 Smallest element is always at the root (index 0)
-
-  Example: [2, 5, 4, 7, 9]
+    🔽 Min Heap
+        Parent is smaller than children
+        parent ≤ left child
+        parent ≤ right child
+    
+      👉 Smallest element is always at the root (index 0)
+    
+      Example: [2, 5, 4, 7, 9]
   
-🔼 Max Heap
-    Parent is greater than children
-    parent ≥ left child
-    parent ≥ right child
-
-👉 Largest element is always at the root
-
-Example:  [9, 7, 8, 3, 2]
+    🔼 Max Heap
+        Parent is greater than children
+        parent ≥ left child
+        parent ≥ right child
+    
+    👉 Largest element is always at the root
+    
+    Example:  [9, 7, 8, 3, 2]
