@@ -1,4 +1,5 @@
 🧠 What is a Heap?
+
     A heap is a special binary tree stored in an array where:
 
   It is a complete binary tree (filled left → right)
