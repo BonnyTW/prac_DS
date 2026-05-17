@@ -6,7 +6,7 @@
   It satisfies a heap property
   
   🔢 Array Index Formulas
-      For a node at index i:
+      For a node at index i: 
 
     👶 Children
        left  = 2*i + 1
